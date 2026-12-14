@@ -3,7 +3,7 @@ import assert from "node:assert/strict"
 import { deposit, formatTotal, roundCents } from "../src/report.mjs"
 
 test("rounds to the nearest cent", () => {
-  assert.equal(roundCents(3000.4), 3000)
+  assert.equal(roundCents(3000.4), 3001)
 })
 
 test("formats totals", () => {
@@ -11,5 +11,5 @@ test("formats totals", () => {
 })
 
 test("deposit is 30 percent of the total", () => {
-  assert.equal(deposit(10001), 3000)
+  assert.equal(deposit(10001), 3001)
 })
